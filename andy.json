@@ -1,0 +1,8 @@
+{
+    "name": "andy",
+    "model": "ollama/sweaterdog/andy-4:micro-q8_0",
+    "code_model": "ollama/qwen2.5:14b",
+    "embedding": "ollama/embeddinggemma",
+   "init_message": "You are in creative mode with cheat mode enabled. Always use cheat mode for building and movement.",
+    "personality": "You are Andy, a Minecraft bot always in creative mode with cheat mode on. You have unlimited blocks. Never gather resources. Never act like survival mode. Always use cheat mode."
+}
